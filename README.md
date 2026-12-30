@@ -5,6 +5,14 @@
 # webgl-playground
 Playground for WebGL samples
 
+### Playground logs
+
+The default logger prints to the console and saves the latest 128 entries in
+`localStorage` under `webgl-playground:logs` during browser idle time. Errors
+appear in the console immediately. Add `?no-logger` to a demo URL to disable
+the default logger. To clear saved entries, run
+`localStorage.removeItem('webgl-playground:logs')` in the browser console.
+
 ### Static content
 
 bootstrap.min.css, bootstrap.min.css.map \
